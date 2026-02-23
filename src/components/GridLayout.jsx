@@ -48,7 +48,7 @@ function GridLayout() {
       </div>
 
       <div className="clicks">clicks: {count}</div>
-      <div className="clicks">keep serching</div>
+      <div className="clicks">keep serching 22222</div>
     </div>
   );
 }
