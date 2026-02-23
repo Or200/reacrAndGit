@@ -1,12 +1,10 @@
-import React from 'react';
-import '../style/Cube.css'
+import React from "react";
+import "../style/Cube.css";
 
-function Cube() {
-  return (
-    <div className='cube'>
-    </div>
-  );
+function Cube({ count, setCount }) {
+  return <div onClick={()=> 
+    
+    setCount(count + 1)} className="cube"></div>;
 }
 
 export default Cube;
-

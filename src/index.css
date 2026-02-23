@@ -10,3 +10,20 @@ body {
  height: 100vh;
  background-color:rgba(40, 73, 132) ;
 }
+
+.bbb {
+  background-color: red;
+  height: 100%;
+}
+.aaa {
+  background-color: rgba(0, 0, 0, 0.075);
+  height: 100%;
+}
+/* .aaa:hover {
+  background-color: rgba(255, 157, 10, 0.2);
+  transform: scale(1.2);
+} */
+.bbb:hover {
+  background-color: rgba(255, 157, 10, 0.2);
+  transform: scale(1.2);
+}

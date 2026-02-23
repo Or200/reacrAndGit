@@ -26,3 +26,9 @@ border: 5px solid  rgba(182, 194, 210);
     height: 25px;
     background-color: palevioletred
 }
+
+.clicks{
+    color: white;
+    font-size: 20px;
+    align-self: center;
+}

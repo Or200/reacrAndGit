@@ -1,6 +1,6 @@
 import React from 'react'
 import "./App.css"
-import GridLayout from './components/GridLayout'
+import GridLayout from './components/GridLayout.Jsx'
 
 function App() {
   return (
