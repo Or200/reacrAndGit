@@ -1,34 +1,33 @@
-
 .parent {
-display: grid;
-grid-template-columns: repeat(10, 1fr);
-grid-template-rows: repeat(10, 1fr);
-grid-column-gap: 5px;
-grid-row-gap: 5px;
-background-color: rgba(182, 194, 210);
-width: 60vh;
-height: 40rem;
-border: 5px solid  rgba(182, 194, 210);
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  grid-column-gap: 5px;
+  grid-row-gap: 5px;
+  background-color: rgba(182, 194, 210);
+  width: 60vh;
+  height: 40rem;
+  border: 5px solid rgba(182, 194, 210);
 }
 .titel {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-.titel h1{
-    color: rgba(229, 99, 98);
+.titel h1 {
+  color: rgba(229, 99, 98);
 }
-.titel h2{
-    color: white;
+.titel h2 {
+  color: white;
 }
-.titel .border-pink{
-    width: 25px;
-    height: 25px;
-    background-color: palevioletred
+.titel .border-pink {
+  width: 25px;
+  height: 25px;
+  background-color: palevioletred;
 }
 
-.clicks{
-    color: white;
-    font-size: 20px;
-    align-self: center;
+.clicks {
+  color: white;
+  font-size: 20px;
+  align-self: center;
 }
