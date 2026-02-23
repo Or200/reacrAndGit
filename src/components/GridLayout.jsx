@@ -28,8 +28,8 @@ function GridLayout() {
   return (
     <div>
       <div className="titel">
-        <h2>Find the </h2>
-        <h1>Secret Color!</h1>
+        <h2>Welcome to the game</h2>
+        <h1>Finf the Color!</h1>
         <div className="border-pink"></div>
       </div>
 
